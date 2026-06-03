@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# Images (add your own, don't commit)
+images/
+
+# OS
+.DS_Store
+Thumbs.db
